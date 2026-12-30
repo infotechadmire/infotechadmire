@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/admire.webp" alt="Admire Infotech" width="390">
   <h1>Admire Infotech</h1>
-  <p><strong>Software for hospitality, education and travel in Nepal</strong></p>
+  <p><strong>Technology, product design and systems integration</strong></p>
 </div>
 
 ## Projects
