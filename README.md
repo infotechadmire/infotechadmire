@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
+  <img src="./assets/admire.webp" alt="Admire Infotech" width="390">
+  <h1>Admire Infotech</h1>
+  <p><strong>Software for hospitality, education and travel in Nepal</strong></p>
+</div>
 
-<!--
-**infotechadmire/infotechadmire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
 
-Here are some ideas to get you started:
+| Product | Focus |
+| --- | --- |
+| **Admire HMS** | Hotel management · Reservations, front desk operations and billing |
+| **Admire SMS** | School management |
+| **Admire Travels** | Travel software · Tour packages, hotel enquiries and transport requests |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About this profile
+
+This is the public project directory for Admire Infotech. We keep application source and deployment settings in private repositories.
+
+Please keep guest details, student records and credentials out of public issues.
